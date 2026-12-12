@@ -1,0 +1,26 @@
+{
+  "nodes": [
+    {
+      "id": "a",
+      "label": "Example gateway"
+    },
+    {
+      "id": "b",
+      "label": "Example switch"
+    },
+    {
+      "id": "c",
+      "label": "Example host"
+    }
+  ],
+  "links": [
+    {
+      "a": "a",
+      "b": "b"
+    },
+    {
+      "a": "b",
+      "b": "c"
+    }
+  ]
+}

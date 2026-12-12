@@ -1,0 +1,18 @@
+# UnlimitedBD Network Topology UI
+
+> Generate a portable standalone HTML network topology viewer with interactive node filtering and SVG connection visualization.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Core](core.py)
+- [CLI](tool.py)
+- [Tests](test_core.py)
+- [License](LICENSE)
+
+Inputs: JSON graph with unique symbolic nodes, labels and undirected links; operator-selected HTML output path.
+
+Outputs: Self-contained local HTML with SVG topology and client-side node filter.
+
+Limits: No live discovery, network scans, remote services or topology claims. Layout is circular, intended for up to 100 nodes. Use sanitized inventories; output includes supplied labels.

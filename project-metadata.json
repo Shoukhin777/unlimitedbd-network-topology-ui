@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "name": "unlimitedbd-network-topology-ui",
+  "title": "UnlimitedBD Network Topology UI",
+  "summary": "Generate a portable standalone HTML network topology viewer with interactive node filtering and SVG connection visualization.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py example.json --output topology.html",
+    "inputs": "JSON graph with unique symbolic nodes, labels and undirected links; operator-selected HTML output path.",
+    "outputs": "Self-contained local HTML with SVG topology and client-side node filter.",
+    "limitations": "No live discovery, network scans, remote services or topology claims. Layout is circular, intended for up to 100 nodes. Use sanitized inventories; output includes supplied labels."
+  },
+  "source_files": [
+    "core.py",
+    "tool.py",
+    "example.json"
+  ],
+  "test_files": [
+    "test_core.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "network-topology",
+    "visualization",
+    "networking",
+    "svg",
+    "web-ui",
+    "python",
+    "open-source",
+    "unlimitedbd-labs",
+    "automation"
+  ],
+  "hashtags": [
+    "#NetworkTopology",
+    "#Visualization",
+    "#Networking",
+    "#Svg",
+    "#WebUi",
+    "#Python",
+    "#OpenSource",
+    "#UnlimitedbdLabs",
+    "#Automation"
+  ],
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "discovery_text": "Generate a portable standalone HTML network topology viewer with interactive node filtering and SVG connection visualization. Inputs: JSON graph with unique symbolic nodes, labels and undirected links; operator-selected HTML output path. Outputs: Self-contained local HTML with SVG topology and client-side node filter. Limits: No live discovery, network scans, remote services or topology claims. Layout is circular, intended for up to 100 nodes. Use sanitized inventories; output includes supplied labels.",
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not execution authorization."
+}
